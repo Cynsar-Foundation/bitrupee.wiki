@@ -4,6 +4,10 @@ The first conclusion is that the credit crunch has resulted from the creation of
 
 Stable coins , the coins that don't fluctuate in value and provide ease of medium of exchange. A currency for 1 billion user in India backed by CO2 emission.
 
+## Caveats
+
+Decentralization tends to make the organization more chaotic
+
 ## Collateral
 
 Dealing with problems of : centralization and dependency on legacy financial institutions
