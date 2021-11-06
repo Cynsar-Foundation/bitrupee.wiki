@@ -4,6 +4,8 @@ Stable coins , the coins that don't fluctuate in value and provide ease of mediu
 
 ## Collateral
 
+Dealing with problems of : centralization and dependency on legacy financial institutions
+
 Finding out the data attributes that allow us to understand what and how much of the CO2 one emits, thus leading to token generation through a registry.
 
 1. Finding a safe and secure method without much of data ingestion.
